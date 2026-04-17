@@ -1,0 +1,37 @@
+/* Smooth fade-in animation */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+  }
+  .fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  /* Stagger effect */
+  .fade-in.delay-1 { transition-delay: 0.2s; }
+  .fade-in.delay-2 { transition-delay: 0.4s; }
+  .fade-in.delay-3 { transition-delay: 0.6s; }
+  
+  /* Subtle floating effect */
+  .float {
+    animation: float 6s ease-in-out infinite;
+  }
+  @keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  
+  /* Button glow hover */
+  .btn-glow:hover {
+    box-shadow: 0 10px 30px rgba(0, 51, 102, 0.25);
+  }
+  
+  /* Image zoom smoother */
+  .img-hover {
+    transition: transform 0.6s ease;
+  }
+  .img-hover:hover {
+    transform: scale(1.08);
+  }
